@@ -1,12 +1,71 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\TodoSolution\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA7A40A-D620-4B34-95A9-0FD1FAC6E92A}|Todo.Core\\Todo.Core.csproj|c:\\users\\alfa\\desktop\\matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\todosolution\\todo.core\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AA7A40A-D620-4B34-95A9-0FD1FAC6E92A}|Todo.Core\\Todo.Core.csproj|solutionrelative:todo.core\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA7A40A-D620-4B34-95A9-0FD1FAC6E92A}|Todo.Core\\Todo.Core.csproj|c:\\users\\alfa\\desktop\\matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\todosolution\\todo.core\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AA7A40A-D620-4B34-95A9-0FD1FAC6E92A}|Todo.Core\\Todo.Core.csproj|solutionrelative:todo.core\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBD32060-222B-4FA5-9BEF-6011EFDA3884}|Todo.Core.Tests\\Todo.Core.Tests.csproj|c:\\users\\alfa\\desktop\\matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\todosolution\\todo.core.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBD32060-222B-4FA5-9BEF-6011EFDA3884}|Todo.Core.Tests\\Todo.Core.Tests.csproj|solutionrelative:todo.core.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoList.cs",
+              "DocumentMoniker": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\TodoSolution\\Todo.Core\\TodoList.cs",
+              "RelativeDocumentMoniker": "Todo.Core\\TodoList.cs",
+              "ToolTip": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\TodoSolution\\Todo.Core\\TodoList.cs",
+              "RelativeToolTip": "Todo.Core\\TodoList.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:03:18.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\TodoSolution\\Todo.Core\\TodoItem.cs",
+              "RelativeDocumentMoniker": "Todo.Core\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\TodoSolution\\Todo.Core\\TodoItem.cs",
+              "RelativeToolTip": "Todo.Core\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:08:26.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\TodoSolution\\Todo.Core.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Todo.Core.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\\u0432\u0442\u043E\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u044C\\TodoSolution\\Todo.Core.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Todo.Core.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:05:58.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
