@@ -1,11 +1,9 @@
 name: Publish package to GitHub Packages 
- 
 on: 
   workflow_run: 
     workflows: ["CI / Build & Test"] 
     types: 
       - completed 
- 
 jobs: 
   publish: 
     if: ${{ github.event.workflow_run.conclusion == 'success' }} 

@@ -12,7 +12,6 @@ namespace Todo.Core
         {
             Title = title?.Trim() ?? throw new ArgumentNullException(nameof(title));
         }
-
         public void MarkDone() => IsDone = true;
         public void MarkUndone() => IsDone = false;
 
