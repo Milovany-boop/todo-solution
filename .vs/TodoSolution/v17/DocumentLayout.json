@@ -40,7 +40,7 @@
               "RelativeDocumentMoniker": ".github\\workflows\\publish-package.yml",
               "ToolTip": "C:\\Users\\Alfa\\Desktop\\Matvey\\practica\\TodoSolution\\.github\\workflows\\publish-package.yml",
               "RelativeToolTip": ".github\\workflows\\publish-package.yml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
               "WhenOpened": "2026-12-11T09:25:30.482Z",
               "EditorCaption": ""
@@ -55,8 +55,7 @@
               "RelativeToolTip": "Todo.Core\\Todo.Core.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-11T09:23:15.014Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T09:23:15.014Z"
             },
             {
               "$type": "Document",
@@ -68,8 +67,7 @@
               "RelativeToolTip": "Todo.Core\\TodoList.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAUwBoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:03:18.731Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T09:03:18.731Z"
             },
             {
               "$type": "Document",
@@ -81,8 +79,7 @@
               "RelativeToolTip": "Todo.Core\\TodoItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:08:26.81Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T09:08:26.81Z"
             },
             {
               "$type": "Document",
@@ -94,8 +91,7 @@
               "RelativeToolTip": "Todo.Core.Tests\\UnitTest1.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:05:58.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T09:05:58.537Z"
             }
           ]
         }
